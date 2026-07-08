@@ -1,4 +1,4 @@
-# StudyPlanner# Study Planner
+# Study Planner
 
 A simple and responsive Study Planner built using HTML, CSS, and JavaScript. The application helps students organize study tasks, manage deadlines, and track task completion.
 
